@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://hdtravel.com.tr/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://hdtravel.com.tr/blog</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hdtravel.com.tr/blog/vip-transfer-nedir</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hdtravel.com.tr/blog/soforlu-vito-kiralama-kimler-icin-idealdir</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hdtravel.com.tr/blog/havalimani-transferinde-neden-vip-hizmet</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hdtravel.com.tr/blog/sehirler-arasi-soforlu-arac-kiralama</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hdtravel.com.tr/gizlilik-politikasi</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://hdtravel.com.tr/kvkk-aydinlatma-metni</loc>
+    <priority>0.3</priority>
+  </url>
+</urlset>

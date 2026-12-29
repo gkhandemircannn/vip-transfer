@@ -1,0 +1,1113 @@
+.booking-wrapper {
+  width: 100%;
+  padding-bottom: 140px !important;
+}
+
+.booking-card,
+.vehicles-result,
+.booking-form,
+.reservation-success {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--ink);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.28);
+}
+
+.booking-card {
+  overflow: visible !important;
+}
+
+.booking-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.booking-top span {
+  display: block;
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.booking-top h2 {
+  margin: 6px 0 0;
+  font-family: var(--serif);
+  font-size: 32px;
+  line-height: 1.05;
+}
+
+.booking-top > i {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: var(--gold-soft);
+  color: var(--gold);
+  font-size: 22px;
+}
+
+.isp-fields {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  overflow: visible !important;
+}
+
+/* SEKMELER: Transfer / Saatlik Kirala / Turlar */
+.booking-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.booking-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  padding: 10px 6px 14px;
+  margin-right: 22px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #8a8a8a;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.booking-tab i {
+  font-size: 16px;
+}
+
+.booking-tab:hover {
+  color: var(--ink);
+}
+
+.booking-tab.active {
+  color: var(--ink);
+}
+
+.booking-tab.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--gold);
+  border-radius: 2px;
+}
+
+/* TURLAR SEKMESİ */
+.tours-tab-content {
+  min-height: 120px;
+}
+
+.tours-tab-loading,
+.tours-tab-empty {
+  padding: 40px 10px;
+  text-align: center;
+  color: #777;
+}
+
+.tours-tab-loading i,
+.tours-tab-empty i {
+  font-size: 32px;
+  color: var(--gold);
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.tours-tab-empty h3 {
+  margin: 6px 0 6px;
+  color: var(--ink);
+}
+
+.tours-tab-empty a {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.tours-tab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.tour-search-card {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tour-search-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+.tour-search-image {
+  height: 140px;
+  background: #f2f2f2;
+}
+
+.tour-search-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tour-search-info {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.tour-search-info h4 {
+  margin: 0;
+  font-size: 17px;
+  color: var(--ink);
+}
+
+.tour-search-info p {
+  margin: 0;
+  font-size: 13px;
+  color: #777;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tour-search-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tour-search-tags span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  color: #555;
+}
+
+.tour-search-tags i {
+  color: var(--gold);
+}
+
+.tour-search-button {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13.5px;
+  padding: 11px 14px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.tour-search-button:hover {
+  background: #1ebc59;
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .booking-tab {
+    font-size: 13px;
+    margin-right: 14px;
+  }
+
+  .tours-tab-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.isp-field {
+  position: relative;
+  flex: 1 1 190px;
+  min-width: 170px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 38px 12px 16px;
+  border: 1px solid #dde5ef;
+  border-radius: 16px;
+  background: #f5f8fc !important;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.isp-field:focus-within {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px var(--gold-soft);
+  background: #f5f8fc !important;
+}
+
+.isp-field-label {
+  color: #8a94a3;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.isp-clear {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: #e6ecf4;
+  color: #6b7280;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.isp-clear:hover {
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+
+.isp-swap {
+  align-self: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #dde5ef;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform 0.25s, border-color 0.2s, color 0.2s;
+}
+
+.isp-swap:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  transform: rotate(180deg);
+}
+
+.isp-field-datetime {
+  flex: 1.6 1 260px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: visible !important;
+}
+
+.isp-datetime-inputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.isp-datetime-divider {
+  flex-shrink: 0;
+  width: 1px;
+  height: 20px;
+  background: #dde5ef;
+}
+
+/* ÖZEL DROPDOWN VE TETİKLEYİCİLER */
+.custom-select-wrapper {
+  position: relative;
+}
+
+.custom-select-trigger {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  background: transparent !important;
+  border: none;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  user-select: none;
+  outline: none;
+}
+
+.custom-select-trigger i {
+  color: var(--gold);
+  font-size: 16px;
+}
+
+.custom-select-trigger span {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+  background: transparent !important;
+  color: var(--ink) !important;
+}
+
+.custom-select-trigger span.placeholder {
+  color: #8a94a3 !important;
+}
+
+.custom-select-trigger .arrow {
+  font-size: 12px;
+  color: #6b7280;
+  transition: transform 0.2s ease;
+}
+
+.custom-select-trigger .arrow.open {
+  transform: rotate(180deg);
+}
+
+.custom-dropdown-list {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  width: 100%;
+  max-height: 240px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #dde5ef;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  z-index: 9999;
+  padding: 6px;
+}
+
+.custom-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.custom-dropdown-item i {
+  color: var(--gold);
+  font-size: 14px;
+}
+
+.custom-dropdown-item:hover {
+  background: #f5f8fc;
+  color: var(--gold);
+}
+
+.custom-dropdown-item.selected {
+  background: var(--gold-soft);
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* ÖZEL TARİH KUTUSU VE ALANI */
+.custom-date-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  background: transparent !important;
+  cursor: pointer;
+}
+
+.custom-date-wrapper i {
+  color: var(--gold);
+  font-size: 16px;
+}
+
+.custom-date-wrapper span {
+  flex: 1;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  background: transparent !important;
+}
+
+.custom-date-wrapper span.placeholder {
+  color: #8a94a3;
+  font-weight: 600;
+}
+
+/* ÖZEL AÇILIR TAKVİM - DAHA KOMPAKT VE ŞIK BOYUT */
+.custom-calendar-dropdown {
+  position: absolute !important;
+  top: calc(100% + 12px) !important;
+  left: 0 !important;
+  width: 270px !important;
+  max-width: none !important;
+  background: #fff !important;
+  border: 1px solid #dde5ef !important;
+  border-radius: 16px !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+  z-index: 999999 !important;
+  padding: 14px !important;
+  user-select: none;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.calendar-header button {
+  background: #f5f8fc;
+  border: 1px solid #dde5ef;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  color: var(--ink);
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.calendar-header button:hover {
+  background: var(--gold-soft);
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #8a94a3;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px !important;
+}
+
+.calendar-day {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  font-size: 12.5px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--ink);
+  background: #f5f8fc;
+  transition: background 0.15s ease;
+}
+
+.calendar-day:hover:not(.disabled):not(.empty) {
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+
+.calendar-day.selected {
+  background: var(--gold) !important;
+  color: var(--ink) !important;
+  font-weight: 700;
+}
+
+.calendar-day.disabled {
+  color: #d1d5db;
+  cursor: not-allowed;
+  background: transparent;
+}
+
+.calendar-day.empty {
+  cursor: default;
+  background: transparent;
+}
+
+/* ARAMA BUTONU */
+.search-button,
+.reservation-submit {
+  width: 100%;
+  height: 52px;
+  margin-top: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.search-button:hover,
+.reservation-submit:hover {
+  background: var(--gold-2);
+}
+
+/* FORM DİĞER ALANLAR */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin-bottom: 12px;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  color: #6b7280;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.booking-form input,
+.booking-form textarea {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #dde5ef;
+  border-radius: 14px;
+  padding: 0 14px;
+  background: #f5f8fc;
+  color: var(--ink);
+  font-weight: 600;
+  outline: none;
+}
+
+.booking-form input:focus,
+.booking-form textarea:focus {
+  border-color: var(--gold);
+  background: #fff;
+  box-shadow: 0 0 0 3px var(--gold-soft);
+}
+
+.booking-form textarea {
+  height: 88px;
+  padding: 12px 14px;
+  resize: vertical;
+}
+
+.reservation-summary {
+  border: 1px solid #e6ecf4;
+  border-radius: 16px;
+  padding: 16px;
+  background: #f5f8fc;
+  margin-top: 10px;
+}
+
+.reservation-summary h4 {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+.reservation-summary > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e6ecf4;
+  font-size: 14px;
+}
+
+.reservation-summary > div:last-child {
+  border-bottom: 0;
+}
+
+.reservation-summary span {
+  color: #6b7280;
+}
+
+.search-result-wrapper {
+  margin-top: 18px;
+}
+
+.result-heading {
+  margin-bottom: 18px;
+}
+
+.result-label {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.result-heading h3 {
+  margin: 8px 0 0;
+  font-family: var(--serif);
+  font-size: 28px;
+}
+
+.vehicle-result-list {
+  display: grid;
+  gap: 12px;
+}
+
+.vehicle-result-card {
+  display: grid;
+  grid-template-columns: 148px 1fr;
+  overflow: hidden;
+  border: 1px solid #e6ecf4;
+  border-radius: 18px;
+  background: #fff;
+}
+
+.vehicle-result-image {
+  background: #efeae0;
+}
+
+.vehicle-result-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vehicle-result-info {
+  padding: 16px;
+}
+
+.vehicle-result-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vehicle-price-tag {
+  display: inline-block;
+  color: var(--gold);
+  font-weight: 800;
+  font-size: 13.5px;
+  margin: 2px 0 10px;
+}
+
+.vehicle-category {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.vehicle-result-info h4 {
+  margin: 6px 0 10px;
+  font-family: var(--serif);
+  font-size: 24px;
+}
+
+.vehicle-features {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 14px;
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.vehicle-features i {
+  margin-right: 6px;
+  color: var(--gold);
+}
+
+.vehicle-result-info button {
+  min-height: 40px;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 16px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.vehicle-result-info button:hover {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.reservation-success {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.reservation-success h3 {
+  margin: 6px 0;
+  font-family: var(--serif);
+  font-size: 24px;
+}
+
+.reservation-success-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13.5px;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.reservation-success-whatsapp:hover {
+  background: #1ebc59;
+  color: #fff;
+}
+
+.reservation-success > i {
+  color: var(--gold);
+  font-size: 42px;
+}
+
+@media (max-width: 700px) {
+  .vehicle-result-card {
+    grid-template-columns: 1fr;
+  }
+  .isp-fields {
+    flex-direction: column;
+  }
+  .isp-field {
+    width: 100%;
+  }
+  .isp-swap {
+    align-self: flex-end;
+    transform: rotate(90deg);
+  }
+}
+
+/* ==========================================
+   NEREDEN / NEREYE ARAMA KUTUSU
+   ========================================== */
+.location-search-field .custom-select-trigger {
+  cursor: text;
+}
+
+.location-search-input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 15px;
+  text-overflow: ellipsis;
+}
+
+.location-search-input::placeholder {
+  color: #8a94a3;
+  font-weight: 600;
+  opacity: 1;
+}
+
+.location-search-field.is-open .location-search-input::placeholder {
+  color: #b3bcc8;
+}
+
+.location-search-field.is-open {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 4px var(--gold-soft);
+}
+
+.location-dropdown-list {
+  min-width: 260px;
+  max-height: 320px;
+  padding: 4px 6px 8px;
+}
+
+.location-group + .location-group {
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px dashed #e3e9f1;
+}
+
+.location-group-title {
+  position: sticky;
+  top: -4px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 10px 6px;
+  background: #fff;
+  color: var(--brand-blue);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.location-group-title i {
+  font-size: 12px;
+}
+
+.custom-dropdown-item.active {
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+
+.custom-dropdown-item.disabled-item {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.location-custom-option {
+  margin-top: 4px;
+  border: 1px dashed var(--gold);
+  color: var(--gold);
+}
+
+.location-empty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 12px;
+  color: #8a94a3;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  /* iOS, 16px altındaki inputlara odaklanınca sayfayı yakınlaştırır */
+  .location-search-input {
+    font-size: 16px;
+  }
+
+  .location-dropdown-list {
+    max-height: 280px;
+  }
+}
+
+/* ==========================================
+   UÇUŞ BİLGİLERİ PANELİ
+   ========================================== */
+.flight-panel {
+  margin: 4px 0 16px;
+  padding: 14px;
+  border: 1px solid #dde5ef;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(26, 144, 224, 0.06), rgba(238, 129, 24, 0.04));
+  transition: border-color 0.2s ease;
+}
+
+.flight-panel.open {
+  border-color: rgba(26, 144, 224, 0.35);
+}
+
+.flight-panel-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.flight-panel-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--brand-blue);
+  color: #fff;
+  font-size: 17px;
+  transform: rotate(-12deg);
+}
+
+.flight-panel-icon i {
+  transform: rotate(12deg);
+}
+
+.flight-panel-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.flight-panel-text strong {
+  display: block;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 15px;
+}
+
+.flight-panel-text small {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.flight-panel-toggle {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid #dde5ef;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.flight-panel-toggle.add {
+  border-color: var(--brand-blue);
+  background: var(--brand-blue);
+  color: #fff;
+}
+
+.flight-panel-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.flight-panel-fields .form-group {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .flight-panel-head {
+    flex-wrap: wrap;
+  }
+
+  .flight-panel-toggle {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .flight-panel-fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================
+   YOLCU / BAGAJ SAYISI (+ / -)
+   ========================================== */
+.count-steppers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.count-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--line, rgba(0, 0, 0, 0.1));
+  border-radius: 14px;
+  background: #fff;
+}
+
+.count-stepper-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink, #0a1628);
+}
+
+.count-stepper-label i {
+  color: var(--gold, #ee8118);
+}
+
+.count-stepper-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.count-stepper-controls button {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 2px solid var(--gold, #ee8118);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--gold, #ee8118);
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.count-stepper-controls button:hover:not(:disabled) {
+  background: var(--gold, #ee8118);
+  color: #fff;
+}
+
+.count-stepper-controls button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.count-stepper-controls output {
+  min-width: 22px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--ink, #0a1628);
+}
+
+@media (max-width: 480px) {
+  .count-steppers {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
